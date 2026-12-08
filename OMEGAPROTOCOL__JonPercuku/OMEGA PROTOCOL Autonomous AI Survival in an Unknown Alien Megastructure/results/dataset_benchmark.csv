@@ -1,0 +1,3 @@
+dataset,chambers,connections,robots,objectives,assigned_tasks,risk_astar_nodes,time_ms,peak_memory_kb
+SMALL,100,300,3,10,3,17,10.01,28.41
+MEDIUM,1000,4000,8,50,8,2,1327.562,232.61

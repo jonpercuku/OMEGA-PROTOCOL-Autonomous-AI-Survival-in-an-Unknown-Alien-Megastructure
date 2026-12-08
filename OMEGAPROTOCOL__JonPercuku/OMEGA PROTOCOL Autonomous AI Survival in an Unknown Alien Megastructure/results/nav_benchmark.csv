@@ -1,0 +1,7 @@
+grid_size,algorithm,expanded_nodes,path_cost,avg_time_ms,peak_memory_kb
+10x10,Dijkstra,100,18.0,1.035,19.55
+10x10,A*,100,18.0,0.837,19.87
+32x32,Dijkstra,1024,62.0,9.656,122.3
+32x32,A*,1024,62.0,14.298,123.33
+100x100,Dijkstra,10000,198.0,138.19,1260.25
+100x100,A*,10000,198.0,164.617,1263.41

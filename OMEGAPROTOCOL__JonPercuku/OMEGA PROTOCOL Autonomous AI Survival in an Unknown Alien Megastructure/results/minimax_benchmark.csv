@@ -1,0 +1,5 @@
+depth,minimax_nodes,alphabeta_nodes,reduction_pct,minimax_ms,alphabeta_ms,scores_match
+2,13,9,30.77,3.001,1.336,True
+3,46,22,52.17,6.496,4.154,True
+4,167,43,74.25,18.928,3.023,True
+5,640,96,85.0,92.454,8.561,True
